@@ -5,6 +5,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/dist/ScrollTrigger'
+import { PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 import styles from './WhyAPFX.module.css'
 
 if (typeof window !== 'undefined') {
@@ -451,9 +452,7 @@ export default function WhyAPFX() {
             {/* Top Bar: "Get Started" on Upper-Right */}
             <div className={styles.topBar}>
               <Link
-                href="https://portal.apfxglobal.com/signup"
-                target="_blank"
-                rel="noopener noreferrer"
+                {...PORTAL_SIGNUP_LINK_PROPS}
                 className={styles.getStartedLink}
               >
                 Get Started

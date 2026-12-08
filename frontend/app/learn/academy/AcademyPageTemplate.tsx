@@ -5,7 +5,7 @@ import AcademyTabNav from '@/components/navigation/AcademyTabNav'
 import styles from './AcademyPage.module.css'
 import { Play, CheckCircle2, ArrowRight } from 'lucide-react'
 import Link from 'next/link'
-import { PORTAL_LINK_PROPS } from '@/config/urls'
+import { PORTAL_LINK_PROPS, PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 
 
 interface AcademyPageProps {
@@ -71,7 +71,7 @@ export default function AcademyPage({ title, description, videoTitle, steps, rel
                                     <h3>Quick Actions</h3>
                                     <ul className={styles.cardList}>
                                         <li>
-                                            <Link {...PORTAL_LINK_PROPS} className={styles.cardLink}>
+                                            <Link {...PORTAL_SIGNUP_LINK_PROPS} className={styles.cardLink}>
                                                 <CheckCircle2 size={16} className={styles.accent} />
                                                 Open Live Account
                                             </Link>

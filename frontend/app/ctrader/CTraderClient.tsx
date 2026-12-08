@@ -19,6 +19,7 @@ import {
   ShieldCheck,
   Activity,
 } from 'lucide-react'
+import { PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 import styles from './CTrader.module.css'
 
 if (typeof window !== 'undefined') {
@@ -227,10 +228,8 @@ export default function CTraderClient() {
             </p>
             <div className={styles.ctaButtons}>
               <Link
-                href="https://portal.apfxglobal.com/signup"
+                {...PORTAL_SIGNUP_LINK_PROPS}
                 className={styles.btnPrimary}
-                target="_blank"
-                rel="noopener noreferrer"
               >
                 Open Live Account
               </Link>

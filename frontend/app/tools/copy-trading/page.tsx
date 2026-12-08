@@ -8,6 +8,7 @@ import {
   Briefcase, TrendingDown, CheckCircle2, ChevronRight, Sliders, Plus
 } from 'lucide-react'
 import Link from 'next/link'
+import { PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 import calcLayout from '@/components/ui/CalculatorLayout.module.css'
 import styles from './CopyTrading.module.css'
 
@@ -616,7 +617,7 @@ export default function CopyTradingPage() {
           </div>
 
           <div style={{ textAlign: 'center', marginTop: '3rem' }}>
-            <Link href="https://portal.apfxglobal.com/signup" target="_blank" rel="noopener noreferrer" className={styles.heroCtaSecondary}>
+            <Link {...PORTAL_SIGNUP_LINK_PROPS} className={styles.heroCtaSecondary}>
               GO TRADE
             </Link>
           </div>

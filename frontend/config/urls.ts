@@ -1,6 +1,6 @@
-export const PORTAL_URL = 'https://portal.apfxglobal.com/'
+export const PORTAL_URL = 'https://account.apfxglobal.com/auth/login'
 
-export const PORTAL_SIGNUP_URL = 'https://portal.apfxglobal.com/signup'
+export const PORTAL_SIGNUP_URL = 'https://account.apfxglobal.com/auth/register'
 
 export const PORTAL_LINK_PROPS = {
     href: PORTAL_URL,

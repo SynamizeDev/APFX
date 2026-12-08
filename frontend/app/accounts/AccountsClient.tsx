@@ -17,7 +17,7 @@ import {
   Wallet,
 } from 'lucide-react'
 import InnerPageHero from '@/components/layout/InnerPageHero'
-import { PORTAL_SIGNUP_LINK_PROPS, PORTAL_LINK_PROPS } from '@/config/urls'
+import { PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 import styles from './AccountsPage.module.css'
 
 const fadeUp: Variants = {
@@ -322,7 +322,7 @@ export default function AccountsClient() {
                   ? 'Keep it simple with the APFX Standard account. Experience all the benefits of our institutional pricing with an all-inclusive spread and no commissions.'
                   : `Optimize your edge with the APFX ${tierName} account. Engineered for professional traders who demand the lowest latency and deepest liquidity pools.`}
               </p>
-              <Link {...PORTAL_LINK_PROPS} className={styles.heroCtaBtn}>
+              <Link {...PORTAL_SIGNUP_LINK_PROPS} className={styles.heroCtaBtn}>
                 Open Account
               </Link>
             </motion.div>
@@ -398,7 +398,7 @@ export default function AccountsClient() {
                       <Check size={14} /> MetaTrader 4 & 5
                     </li>
                   </ul>
-                  <Link {...PORTAL_LINK_PROPS} className={styles.summaryBtn}>
+                  <Link {...PORTAL_SIGNUP_LINK_PROPS} className={styles.summaryBtn}>
                     Open Account
                   </Link>
                 </div>

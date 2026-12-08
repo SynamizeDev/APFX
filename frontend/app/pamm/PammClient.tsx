@@ -1,4 +1,4 @@
-﻿'use client'
+'use client'
 
 import { motion } from 'framer-motion'
 import Link from 'next/link'
@@ -16,7 +16,7 @@ import {
   CheckCircle2,
   ChevronRight,
 } from 'lucide-react'
-import { PORTAL_LINK_PROPS } from '@/config/urls'
+import { PORTAL_LINK_PROPS, PORTAL_SIGNUP_LINK_PROPS } from '@/config/urls'
 import styles from './PammPage.module.css'
 
 export default function PammClient() {
@@ -351,7 +351,7 @@ export default function PammClient() {
               returns or a proven strategy manager seeking capital to scale.
             </p>
             <div className={styles.ctaButtons}>
-              <Link {...PORTAL_LINK_PROPS} className={styles.btnPrimary}>
+              <Link {...PORTAL_SIGNUP_LINK_PROPS} className={styles.btnPrimary}>
                 Open PAMM Account
               </Link>
               <Link href="/support" className={styles.btnOutline}>

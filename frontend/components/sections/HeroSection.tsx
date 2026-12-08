@@ -4,6 +4,7 @@ import { useState, useCallback, useEffect } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { motion, AnimatePresence, type Variants } from 'framer-motion'
+import { PORTAL_SIGNUP_URL } from '@/config/urls'
 import styles from './HeroSection.module.css'
 
 interface HeroSlide {
@@ -52,11 +53,11 @@ const SLIDES: HeroSlide[] = [
     body: 'Access global markets with competitive spreads, fast execution, and powerful trading tools designed for modern traders.',
     primaryCta: {
       text: 'Open Live Account',
-      href: 'https://portal.apfxglobal.com/signup',
+      href: PORTAL_SIGNUP_URL,
     },
     secondaryCta: {
       text: 'Try Demo Account',
-      href: 'https://portal.apfxglobal.com/signup',
+      href: PORTAL_SIGNUP_URL,
     },
     trustItems: [],
     imageSrc: '',
